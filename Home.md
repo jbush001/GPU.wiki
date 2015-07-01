@@ -1,1 +1,1 @@
-Welcome to the gpu wiki!
+![Sponza](gpu.png)<br>
